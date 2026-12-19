@@ -4,7 +4,7 @@
 Undergraduate Researcher at **ENABLE Lab** | Aspiring **Robotics, Software Engineering, Computer Vision & Autonomous Systems** Intern (Summer 2027)
 
 - 🔭 **Currently working on:** mHealth mobile app development (BLE & pressure-relief alerts), Human-Robot Interaction with a **Kinova Gen3** robotic arm, and preparing for **ZED-X** terrain perception research
-- 📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/sofia-nguyen-ua/) · [Personal email](sofianguyen25.09@gmail.com) · [University Email](anguyen29@crimson.ua.edu) · [Resume](https://github.com/AThw259/AThw259/blob/main/resume.pdf)
+- 📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/sofia-nguyen-ua/) · [Personal email](sofianguyen25.09@gmail.com) · [University Email](anguyen29@crimson.ua.edu) · [Resume](https://github.com/AThw259/AThw259/blob/main/Resume_Sofia.pdf)
 
 ---
 
